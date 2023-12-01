@@ -1,2 +1,2 @@
 Welcome to the isv2 wiki!
-- [[つかいかた|つかいかた]]
+- [[つかいかた|usage_jp]]
