@@ -32,7 +32,7 @@
 
 ### Scene
 
-<img src="https://github.com/kam1610/isv2/assets/936120/c8416aa7-6359-429a-bef7-0d16230c8143" width="800px">
+<img src="https://github.com/kam1610/isv2/assets/936120/2a7a1824-44c5-4d6e-ad5c-be460f9cb836" width="800px">
 
 
 cropは、以下のように対象の画像を切り抜きます．
