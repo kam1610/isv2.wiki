@@ -15,7 +15,7 @@
     * **Pmat**      Matを一つしか持たないPage
 * **Group**         Sceneをまとめて管理するためのノード
 
-<img src="https://github.com/kam1610/isv2/assets/936120/4a70df3a-90c0-4926-864c-edf062fb320e" width="600px">
+<img src="https://github.com/kam1610/isv2/assets/936120/6fcdbef4-f1e8-43a6-8ae0-c94b76cd90c6" width="600px">
 
 ## ノードの追加/削除
 
