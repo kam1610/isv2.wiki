@@ -71,6 +71,61 @@ T.B.W.: jsonファイルを直接編集する際のガイド
 
 ![disable_img](https://github.com/kam1610/isv2/assets/936120/52c59a5a-8aec-4c43-acf3-e4125633a8a2)
 
+## ショートカットキー
+
+9709239(2024/04/03)以降のバージョンでショートカットキーを設定できます．
+バイナリと同じディレクトリに [`keybind.conf`](https://github.com/kam1610/isv2/blob/main/keybind.conf) を格納してください．
+また，特殊なキー表記(`bracketright`など)をする場合は，[`gdkkeysyms.h`](https://gitlab.gnome.org/GNOME/gtk/-/blob/main/gdk/gdkkeysyms.h)を参照してください．
+デフォルトの設定は下記のとおりです．
+
+| Keyword          | Displayed on menu    | Keybind      |
+|------------------|----------------------|--------------|
+| **tree view**    |                      |              |
+| FwdNode          | forward node         | Alt+n        |
+| BackNode         | backward node        | Alt+p        |
+| FwdPage          | forward page         | Alt+Shift+n  |
+| BackPage         | backward page        | Alt+Shift+p  |
+| CollapseNode     | collapse node        | Alt+c        |
+| ExpandNode       | expand node          | Alt+e        |
+| CloseAllPage     | CloseAll_Page        | Ctrl+]       |
+| CloseAllScene    | CloseAll_Scene       | Alt+]        |
+| ToggleBgimg      | _ToggleBgimg         | Ctrl+b       |
+| **tree edit**    |                      |              |
+| AddTreeNodeGroup | add group            | Ctrl+Shift+g |
+| AddTreeNodeScene | add scene            | Ctrl+Shift+s |
+| AddTreeNodePage  | add page             | Ctrl+Shift+p |
+| AddTreeNodeMat   | add mat              | Ctrl+Shift+m |
+| AddTreeNodePmat  | add pmat             | Ctrl+Shift+t |
+| RemoveTreeNode   | remove node          | Ctrl+Shift+r |
+| **text edit**    |                      |              |
+| CursorFwdChar    | forward char         | Alt+;        |
+| CursorBackChar   | backward char        | Alt+j        |
+| CursorFwdWord    | forward word         | Alt+o        |
+| CursorBackWord   | backword word        | Alt+i        |
+| CursorNextLine   | next line            | Alt+k        |
+| CursorPrevLine   | prev line            | Alt+l        |
+| CursorNextLine3  | next line 3          | Alt+9        |
+| CursorPrevLine3  | prev line 3          | Alt+0        |
+| CursorBegLine    | beginning line       | Ctrl+a       |
+| CursorEndLine    | end line             | Ctrl+e       |
+| CursorBegBuff    | beginning buffer     | Alt+<        |
+| CursorEndBuff    | end buffer           | Alt+\>       |
+| DelBackChar      | delete backward char | Ctrl+h       |
+| DelChar          | delete char          | Ctrl+d       |
+| KillLine         | kill line            | Ctrl+k       |
+| BackKillWord     | backward kill word   | Alt+h        |
+| KillWord         | kill word            | Alt+d        |
+| NewLine          | new line             | Ctrl+m       |
+| OpenLine         | open line            | Ctrl+o       |
+| Dakuten          | dakuten              | Ctrl+"       |
+| TextCopy         | copy text            | Alt+w        |
+| TextCut          | cut text             | Ctrl+w       |
+| TextPaste        | paste text           | Ctrl+y       |
+| **focus pane**   |                      |              |
+| FocusText        | focus text view      | F2           |
+| FocusTree        | focus tree           | F3           |
+| FocusAttr        | focus attribute      | F4           |
+
 ## 不具合/要望の連絡先
 
 (できれば)現象，再現手順，ログなどを添えてIssuesからご連絡ください．
