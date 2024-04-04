@@ -19,7 +19,7 @@
 
 ## ノードの追加/削除
 
-<img src="https://github.com/kam1610/isv2/assets/936120/fc1cd202-41e7-49bb-9e36-79474c1720f9" width="600px">
+<img src="https://github.com/kam1610/isv2/assets/936120/3531a30a-8d32-4d89-bd61-aec232d75a76" width="600px">
 
 * **undo/redo** ノードの操作(生成，移動，削除)の取り消し，やり直しをします．入力値などの変更には未対応の実験的な機能です．
 * **dump** ツリーを標準出力に出力します(デバッグ用)
