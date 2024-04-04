@@ -14,7 +14,8 @@
         * **Ovimg** 将来拡張用，立ち絵や吹き出しなど，pageに追加する画像の配置
     * **Pmat**      Matを一つしか持たないPage
 * **Group**         Sceneをまとめて管理するためのノード
-<img src="https://github.com/kam1610/isv2/assets/936120/2c4ae9ef-f363-4d61-9aa8-4c5a115be492" width="600px">
+
+<img src="https://github.com/kam1610/isv2/assets/936120/4a70df3a-90c0-4926-864c-edf062fb320e" width="600px">
 
 ## ノードの追加/削除
 
