@@ -1,5 +1,5 @@
 * 最近のリリース
-[v0.1.0](https://github.com/kam1610/isv2/releases/tag/v0.1.0)
+  * [releases](https://github.com/kam1610/isv2/releases/)
 
 # 各種説明
 
